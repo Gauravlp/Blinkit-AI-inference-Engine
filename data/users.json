@@ -1,0 +1,190 @@
+[
+  {
+    "id": "user_fitness",
+    "name": "Sarah (Fitness Goal)",
+    "behaviour": {
+      "searches": [
+        "whey protein isolate",
+        "gym gloves",
+        "low calorie snacks"
+      ],
+      "purchases": [
+        "High-Fiber Rolled Oats (1kg)",
+        "Organic Creamy Peanut Butter"
+      ],
+      "views": [
+        "Leakproof Shaker Bottle",
+        "Non-Slip Yoga Mat (6mm)"
+      ]
+    }
+  },
+  {
+    "id": "user_traveller",
+    "name": "Rahul (Travelling Soon)",
+    "behaviour": {
+      "searches": [
+        "universal adapter",
+        "tsa lock",
+        "mini toothpaste",
+        "electrolyte sachets"
+      ],
+      "purchases": [
+        "Baked Pita Chips",
+        "Roasted Almonds (200g)"
+      ],
+      "views": [
+        "Memory Foam Travel Pillow",
+        "Emergency Medical Kit"
+      ]
+    }
+  },
+  {
+    "id": "user_pet",
+    "name": "Amit (New Puppy Parent)",
+    "behaviour": {
+      "searches": [
+        "puppy kibble",
+        "dog leash",
+        "flea shampoo"
+      ],
+      "purchases": [
+        "Interactive Squeaky Toy"
+      ],
+      "views": [
+        "Premium Active Dog Kibble (3kg)",
+        "Oatmeal Pet Shampoo (500ml)"
+      ]
+    }
+  },
+  {
+    "id": "user_student",
+    "name": "Priya (Late-night Study)",
+    "behaviour": {
+      "searches": [
+        "instant ramyun",
+        "red bull pack",
+        "gel pens",
+        "desk lamp"
+      ],
+      "purchases": [
+        "A5 Hardcover Notebook"
+      ],
+      "views": [
+        "Double Shot Cold Brew Can",
+        "Spicy Shin Ramyun Pack"
+      ]
+    }
+  },
+  {
+    "id": "user_parent",
+    "name": "Karan (Newborn Parent)",
+    "behaviour": {
+      "searches": [
+        "newborn diapers size 1",
+        "baby formula stage 1",
+        "wipes sensitive"
+      ],
+      "purchases": [
+        "Tear-Free Baby Shampoo (200ml)"
+      ],
+      "views": [
+        "Ultra Dry Diapers (80-pack)",
+        "Organic Apple & Banana Baby Food"
+      ]
+    }
+  },
+  {
+    "id": "user_professional",
+    "name": "Neha (Busy Work Week)",
+    "behaviour": {
+      "searches": [
+        "ready to eat lunch",
+        "office coffee",
+        "quick meal"
+      ],
+      "purchases": [
+        "Microwave Butter Chicken Meal",
+        "Double Shot Cold Brew Can"
+      ],
+      "views": [
+        "Office Trail Mix (250g)",
+        "Travel Toiletries Pack"
+      ]
+    }
+  },
+  {
+    "id": "user_home_cook",
+    "name": "Ravi (Weekend Cooking)",
+    "behaviour": {
+      "searches": [
+        "basmati rice",
+        "garam masala",
+        "fresh vegetables"
+      ],
+      "purchases": [
+        "Cold-Pressed Mustard Oil (1L)",
+        "Fresh Mixed Vegetables Pack"
+      ],
+      "views": [
+        "Basmati Rice (5kg)",
+        "Garam Masala Blend (100g)"
+      ]
+    }
+  },
+  {
+    "id": "user_host",
+    "name": "Meera (Hosting Friends)",
+    "behaviour": {
+      "searches": [
+        "party snacks",
+        "sparkling soda",
+        "disposable plates"
+      ],
+      "purchases": [
+        "Party Mix Snack Bowl",
+        "Room Freshener Spray"
+      ],
+      "views": [
+        "Sparkling Lemon Soda (6-pack)",
+        "Disposable Party Plates (20-pack)"
+      ]
+    }
+  },
+  {
+    "id": "user_moved",
+    "name": "Arjun (Just Moved In)",
+    "behaviour": {
+      "searches": [
+        "storage bins",
+        "floor cleaner",
+        "non stick pan"
+      ],
+      "purchases": [
+        "Multi-Surface Floor Cleaner (1L)",
+        "Modular Storage Bins (Set of 3)"
+      ],
+      "views": [
+        "Non-Stick Frying Pan (24cm)",
+        "Multi-Surface Floor Cleaner (1L)"
+      ]
+    }
+  },
+  {
+    "id": "user_festival",
+    "name": "Deepa (Diwali Prep)",
+    "behaviour": {
+      "searches": [
+        "diwali sweets",
+        "diya lights",
+        "gift hamper"
+      ],
+      "purchases": [
+        "Assorted Mithai Box (500g)"
+      ],
+      "views": [
+        "LED Diya String Lights",
+        "Festive Gift Hamper"
+      ]
+    }
+  }
+]

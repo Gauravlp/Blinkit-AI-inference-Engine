@@ -1,0 +1,194 @@
+[
+  {
+    "id": "traveller",
+    "name": "Traveller",
+    "description": "User is planning or preparing for a trip.",
+    "jobs": [
+      "Prepare travel essentials",
+      "Pack quick snacks and hydration",
+      "Prepare first-aid and wellness kit"
+    ],
+    "categories": [
+      "Travel Accessories",
+      "Snacks & Munchies",
+      "Medicines & First Aid",
+      "Personal Care"
+    ],
+    "keywords": [
+      "travel", "trip", "flight", "adapter", "luggage", "passport", "hotel",
+      "toiletries", "tsa", "pillow", "electrolyte", "first aid", "medical kit"
+    ]
+  },
+  {
+    "id": "pet_parent",
+    "name": "Pet Parent",
+    "description": "User has a dog, cat, or other pet and needs pet care supplies.",
+    "jobs": [
+      "Stock up on pet food and treats",
+      "Maintain pet hygiene and grooming",
+      "Purchase pet play toys"
+    ],
+    "categories": [
+      "Pet Food",
+      "Pet Grooming",
+      "Pet Toys & Accessories"
+    ],
+    "keywords": [
+      "pet", "dog", "cat", "puppy", "kitten", "kibble", "leash", "collar",
+      "flea", "shampoo", "treats", "toy", "litter", "grooming"
+    ]
+  },
+  {
+    "id": "fitness_journey",
+    "name": "Fitness Journey",
+    "description": "User is focusing on health, exercise, or a clean diet.",
+    "jobs": [
+      "Gym workout preparation",
+      "Healthy snack and supplement intake",
+      "Post-workout recovery"
+    ],
+    "categories": [
+      "Health & Supplements",
+      "Organic & Healthy Foods",
+      "Fitness Gear"
+    ],
+    "keywords": [
+      "protein", "whey", "gym", "workout", "fitness", "yoga", "oats",
+      "peanut butter", "supplement", "shaker", "gloves", "mat", "calorie",
+      "healthy", "recovery", "hydration"
+    ]
+  },
+  {
+    "id": "student",
+    "name": "Student",
+    "description": "User is studying, preparing for exams, or setting up a study room.",
+    "jobs": [
+      "Late-night study fuel",
+      "Stationery and organization",
+      "Quick easy-to-cook meals"
+    ],
+    "categories": [
+      "Stationery & Office",
+      "Instant & Frozen Foods",
+      "Energy Drinks & Coffee"
+    ],
+    "keywords": [
+      "study", "exam", "notebook", "pen", "stationery", "ramyun", "noodles",
+      "coffee", "energy drink", "red bull", "desk", "late night", "college"
+    ]
+  },
+  {
+    "id": "new_parent",
+    "name": "New Parent",
+    "description": "User is caring for a baby or toddler.",
+    "jobs": [
+      "Baby feeding and nutrition",
+      "Diapering and hygiene",
+      "Baby skin and health care"
+    ],
+    "categories": [
+      "Baby Food",
+      "Diapers & Wipes",
+      "Baby Care & Hygiene"
+    ],
+    "keywords": [
+      "baby", "newborn", "diaper", "formula", "wipes", "infant", "toddler",
+      "feeding", "shampoo", "nappy", "pacifier", "milk powder"
+    ]
+  },
+  {
+    "id": "working_professional",
+    "name": "Working Professional",
+    "description": "User is managing a busy work routine and needs quick, convenient essentials.",
+    "jobs": [
+      "Quick office meals and snacks",
+      "Stay energized through the workday",
+      "Maintain personal care on the go"
+    ],
+    "categories": [
+      "Ready-to-Eat Meals",
+      "Energy Drinks & Coffee",
+      "Personal Care"
+    ],
+    "keywords": [
+      "office", "work", "lunch", "meal", "ready to eat", "coffee", "energy",
+      "professional", "commute", "quick bite", "desk snack"
+    ]
+  },
+  {
+    "id": "home_cook",
+    "name": "Home Cook",
+    "description": "User is preparing meals at home and stocking kitchen essentials.",
+    "jobs": [
+      "Stock pantry staples",
+      "Buy fresh ingredients",
+      "Upgrade cooking tools and spices"
+    ],
+    "categories": [
+      "Cooking Essentials",
+      "Fresh Produce",
+      "Spices & Condiments"
+    ],
+    "keywords": [
+      "cook", "cooking", "recipe", "spice", "masala", "oil", "rice", "flour",
+      "vegetable", "onion", "tomato", "kitchen", "pantry", "grocery"
+    ]
+  },
+  {
+    "id": "host",
+    "name": "Host",
+    "description": "User is preparing to welcome guests or host an event at home.",
+    "jobs": [
+      "Stock party snacks and beverages",
+      "Prepare serving essentials",
+      "Create a welcoming atmosphere"
+    ],
+    "categories": [
+      "Party Snacks & Beverages",
+      "Home Entertaining",
+      "Cleaning & Freshness"
+    ],
+    "keywords": [
+      "host", "guest", "party", "gathering", "serve", "chips", "soda",
+      "entertaining", "weekend", "friends", "celebration", "snacks"
+    ]
+  },
+  {
+    "id": "recently_moved",
+    "name": "Recently Moved",
+    "description": "User has recently relocated and is setting up a new home.",
+    "jobs": [
+      "Set up basic kitchen supplies",
+      "Organize and clean the new space",
+      "Restock everyday household essentials"
+    ],
+    "categories": [
+      "Home Organization",
+      "Cleaning Supplies",
+      "Kitchen Essentials"
+    ],
+    "keywords": [
+      "move", "moving", "relocate", "new home", "setup", "organizer",
+      "cleaning", "detergent", "mop", "storage", "household", "essentials"
+    ]
+  },
+  {
+    "id": "festival_shopper",
+    "name": "Festival Shopper",
+    "description": "User is preparing for a festival or seasonal celebration.",
+    "jobs": [
+      "Buy sweets and festive treats",
+      "Decorate the home",
+      "Pick gifts and greeting essentials"
+    ],
+    "categories": [
+      "Festive Sweets & Snacks",
+      "Festive Decor",
+      "Gifting"
+    ],
+    "keywords": [
+      "festival", "diwali", "holi", "celebration", "sweet", "mithai",
+      "decoration", "diya", "gift", "rangoli", "puja", "festive"
+    ]
+  }
+]

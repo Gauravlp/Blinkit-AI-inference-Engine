@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Environment configurations
+.env
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.oxlintrc.json
+
+# OS specific files
+.DS_Store
