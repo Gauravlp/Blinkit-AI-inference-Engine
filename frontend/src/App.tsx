@@ -139,7 +139,9 @@ export default function App() {
   const [supportedContexts, setSupportedContexts] = useState<ContextDefinition[]>([]);
   const [allProducts, setAllProducts] = useState<Product[]>([]);
 
-  const API_BASE = 'http://localhost:8000/api';
+  const API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+    ? 'http://localhost:8000/api'
+    : '/api';
 
   // Load supported contexts on startup
   useEffect(() => {
